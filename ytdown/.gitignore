@@ -1,0 +1,11 @@
+ffmpeg.zip
+ffmpeg-master-latest-win64-gpl/
+downloads/
+__pycache__/
+previews/
+venv/
+*.pyc
+.env
+cookies.txt
+*.cookies
+cloudflared*
